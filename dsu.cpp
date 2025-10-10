@@ -1,6 +1,6 @@
 #include<iostream>
 #include<vector>
-
+// added comment
 using namespace std;
 
 int findParent(vector<int>& parent,int x){
